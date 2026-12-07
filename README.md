@@ -8,7 +8,7 @@ No installer, no PowerShell, no .NET, no admin rights.
 
 ## Use it
 
-1. Download `VMX-Lite.exe` from the [latest release](../../releases/latest).
+1. Download [`VMX-Lite.exe`](https://github.com/systemwizard1/vmx-lite/raw/main/download/VMX-Lite.exe). It's in the `download` folder.
 2. Double-click it, or drag an ISO onto it.
 3. Pick your ISO, a VM name, and where to save it.
 4. Check the settings it detected (OS, 32/64-bit, BIOS/UEFI), then set RAM, CPU cores and disk size.
@@ -65,6 +65,6 @@ CC="zig cc" ./tests/run-tests.sh
 
 ## Notes
 
-- The `.exe` is unsigned, so Windows SmartScreen may warn about an unknown publisher.
+- The `.exe` is unsigned, so Windows SmartScreen may warn about an unknown publisher. It is built from this source with `./build.sh`. SHA-256: `b35cac71075b2e6be7ca3d22b20a202e8b0621a5123a3ce74fa002a53915b335`
 - Windows 7 is no longer supported by Microsoft. Keep old guests offline when you can, and avoid sensitive browsing in them.
 - VMX Lite is an independent tool and is not affiliated with VMware or Broadcom.

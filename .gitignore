@@ -1,4 +1,5 @@
 *.exe
+!download/VMX-Lite.exe
 *.iso
 *.vmdk
 *.vmx
