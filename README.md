@@ -8,7 +8,7 @@ No installer, no PowerShell, no .NET, no admin rights.
 
 ## Use it
 
-1. Download [`VMX-Lite.exe`](https://github.com/systemwizard1/vmx-lite/raw/main/download/VMX-Lite.exe). It's in the `download` folder.
+1. Download [`VMX-Lite.exe`](https://github.com/bread-crust/vmx-lite/raw/main/download/VMX-Lite.exe). It's in the `download` folder.
 2. Double-click it, or drag an ISO onto it.
 3. Pick your ISO, a VM name, and where to save it.
 4. Check the settings it detected (OS, 32/64-bit, BIOS/UEFI), then set RAM, CPU cores and disk size.
