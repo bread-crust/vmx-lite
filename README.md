@@ -68,3 +68,7 @@ CC="zig cc" ./tests/run-tests.sh
 - The `.exe` is unsigned, so Windows SmartScreen may warn about an unknown publisher. It is built from this source with `./build.sh`. SHA-256: `b35cac71075b2e6be7ca3d22b20a202e8b0621a5123a3ce74fa002a53915b335`
 - Windows 7 is no longer supported by Microsoft. Keep old guests offline when you can, and avoid sensitive browsing in them.
 - VMX Lite is an independent tool and is not affiliated with VMware or Broadcom.
+
+## License
+
+[MIT](LICENSE)
